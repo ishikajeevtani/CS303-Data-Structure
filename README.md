@@ -18,6 +18,22 @@ All programs are written in C and compiled with GCC.
 | 3 | Tower of Hanoi using Recursion | SectionB_Stack/B3_tower_of_hanoi.c |
 | 4 | Factorial using Recursion (with stack states) | SectionB_Stack/B4_factorial_recursion.c |
 
+## Section C - Queue
+| No. | Program | File |
+|-----|---------|------|
+| 1 | Queue using Array | SectionC_Queue/C1_queue_array.c |
+| 2 | Queue using Pointers | SectionC_Queue/C2_queue_pointers.c |
+| 3 | Circular Queue using Array | SectionC_Queue/C3_circular_queue_array.c |
+
+## Section D - Trees & Graphs
+| No. | Program | File |
+|-----|---------|------|
+| 1 | Binary Search Tree | SectionD_TreesGraphs/D1_binary_search_tree.c |
+| 2 | BST PreOrder / InOrder / PostOrder | SectionD_TreesGraphs/D2_bst_traversals.c |
+| 3 | Kruskal Algorithm | SectionD_TreesGraphs/D3_kruskal.c |
+| 4 | Prim Algorithm | SectionD_TreesGraphs/D4_prim.c |
+| 5 | Dijkstra Algorithm | SectionD_TreesGraphs/D5_dijkstra.c |
+
 ## Section E - Sorting & Searching
 | No. | Program | File |
 |-----|---------|------|
