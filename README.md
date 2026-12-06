@@ -32,7 +32,6 @@ All programs are written in C and compiled with GCC.
 | 2 | BST PreOrder / InOrder / PostOrder | SectionD_TreesGraphs/D2_bst_traversals.c |
 | 3 | Kruskal Algorithm | SectionD_TreesGraphs/D3_kruskal.c |
 | 4 | Prim Algorithm | SectionD_TreesGraphs/D4_prim.c |
-| 5 | Dijkstra Algorithm | SectionD_TreesGraphs/D5_dijkstra.c |
 
 ## Section E - Sorting & Searching
 | No. | Program | File |
